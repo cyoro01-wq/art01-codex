@@ -1,0 +1,4 @@
+interface:
+  display_name: "art01"
+  short_description: "人生をポップグラフィック編集アートへ翻訳する画像生成スキル"
+  default_prompt: "Use $art01 to create a pop graphic editorial identity artwork from the conversation."
